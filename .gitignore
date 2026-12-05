@@ -1,0 +1,24 @@
+# Secretos: nunca subir
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.db
+*.sqlite
+secrets/
+claude_desktop_config.json
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+
+# Archivo vacio de prueba (borrar a mano)
+zz_test.md
